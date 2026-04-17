@@ -3,11 +3,14 @@
  * to the console.
  *
  * @author Nallana Sai Suraj
- * @version 1.0
+ * @version 3.0
  */
 
 public class HelloApp {
+
     public static void main(String[] args) {
-        System.out.println("Hello, World!");
+
+        String name = (args.length > 0) ? args[0] : "World";
+        System.out.println("Hello, " + name + "!");
     }
 }
